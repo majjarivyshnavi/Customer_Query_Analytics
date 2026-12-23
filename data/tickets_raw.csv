@@ -1,0 +1,1021 @@
+ticket_id,customer_id,category,query_description,priority,status,created_date,resolved_date,agent_id
+CQ001,C006,Product,Need product information,Medium,Pending,2026-11-06,,A001
+CQ002,C057,Refund,Refund not received,High,Resolved,2026-10-18,2026-10-22,A005
+CQ003,C089,Delivery,Order delivery is delayed,Medium,Pending,2026-10-27,,A002
+CQ004,C006,Delivery,Order delivery is delayed,Low,Resolved,2026-02-28,2026-03-02,A003
+CQ005,C032,Refund,Refund not received,High,Resolved,2026-12-03,2026-12-08,A001
+CQ006,C096,Refund,Refund not received,High,Pending,2026-03-12,,A002
+CQ007,C004,Product,Need product information,Medium,Pending,2026-10-01,,A002
+CQ008,C090,Delivery,Order delivery is delayed,Low,Resolved,2026-05-27,2026-05-30,A001
+CQ009,C059,Refund,Refund not received,High,Resolved,2026-12-04,2026-12-11,A003
+CQ010,C025,Refund,Refund not received,High,Resolved,2026-08-29,2026-09-01,A004
+CQ011,C066,Refund,Refund not received,High,Resolved,2026-11-18,2026-11-22,A004
+CQ012,C034,Delivery,Order delivery is delayed,Low,Pending,2026-12-09,,A002
+CQ013,C045,Delivery,Order delivery is delayed,Low,Resolved,2026-12-04,2026-12-05,A003
+CQ014,C074,Refund,Refund not received,High,Resolved,2026-04-06,2026-04-07,A002
+CQ015,C069,Payment,Payment deducted but order not confirmed,High,Resolved,2025-12-26,2026-01-01,A002
+CQ016,C085,Refund,Refund not received,High,Resolved,2026-11-18,2026-11-23,A001
+CQ017,C042,Delivery,Order delivery is delayed,Low,Resolved,2026-04-08,2026-04-12,A004
+CQ018,C049,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-16,2026-09-22,A002
+CQ019,C027,Delivery,Order delivery is delayed,Low,Resolved,2026-05-30,2026-05-30,A004
+CQ020,C028,Login,Unable to login to account,Low,Resolved,2026-04-29,2026-05-06,A005
+CQ021,C085,Refund,Refund not received,High,Resolved,2026-09-28,2026-09-29,A005
+CQ022,C026,Refund,Refund not received,High,Resolved,2026-08-25,2026-08-29,A002
+CQ023,C099,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-20,2026-08-27,A001
+CQ024,C050,Refund,Refund not received,High,Resolved,2026-02-04,2026-02-07,A004
+CQ025,C099,Refund,Refund not received,High,Pending,2026-10-09,,A001
+CQ026,C032,Login,Unable to login to account,Medium,Resolved,2026-09-24,2026-10-01,A001
+CQ027,C057,Refund,Refund not received,High,Pending,2026-04-30,,A005
+CQ028,C096,Login,Unable to login to account,Low,Pending,2026-03-18,,A004
+CQ029,C067,Refund,Refund not received,High,Pending,2026-08-19,,A004
+CQ030,C031,Delivery,Order delivery is delayed,Low,Resolved,2026-05-12,2026-05-13,A003
+CQ031,C030,Refund,Refund not received,High,Resolved,2026-03-22,2026-03-23,A004
+CQ032,C070,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-21,2026-11-27,A004
+CQ033,C099,Refund,Refund not received,High,Resolved,2026-09-09,2026-09-15,A005
+CQ034,C046,Account,Want to update account details,Medium,Resolved,2026-03-04,2026-03-10,A003
+CQ035,C035,Login,Unable to login to account,Low,Resolved,2026-03-23,2026-03-26,A004
+CQ036,C052,Refund,Refund not received,High,Resolved,2026-06-07,2026-06-12,A002
+CQ037,C076,Product,Need product information,Medium,Pending,2026-02-08,,A005
+CQ038,C060,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-28,2026-02-03,A002
+CQ039,C042,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-12,2026-06-17,A003
+CQ040,C011,Login,Unable to login to account,Low,Resolved,2026-08-03,2026-08-09,A004
+CQ041,C045,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-22,,A002
+CQ042,C003,Delivery,Order delivery is delayed,Medium,Resolved,2026-12-08,2026-12-11,A005
+CQ043,C073,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-20,2026-10-27,A002
+CQ044,C078,Refund,Refund not received,High,Resolved,2026-08-14,2026-08-19,A001
+CQ045,C040,Login,Unable to login to account,Medium,Resolved,2026-07-17,2026-07-18,A005
+CQ046,C089,Delivery,Order delivery is delayed,Low,Resolved,2026-06-03,2026-06-06,A002
+CQ047,C073,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-22,,A001
+CQ048,C083,Refund,Refund not received,High,Resolved,2026-05-18,2026-05-23,A003
+CQ049,C047,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-22,2026-05-29,A004
+CQ050,C069,Delivery,Order delivery is delayed,Low,Resolved,2026-09-24,2026-09-28,A004
+CQ051,C032,Refund,Refund not received,High,Resolved,2026-02-23,2026-02-27,A001
+CQ052,C073,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-07,,A005
+CQ053,C024,Delivery,Order delivery is delayed,Low,Pending,2026-12-09,,A004
+CQ054,C077,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-13,2026-08-18,A003
+CQ055,C063,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-10,2026-11-13,A005
+CQ056,C003,Login,Unable to login to account,Low,Resolved,2026-01-27,2026-02-03,A001
+CQ057,C075,Refund,Refund not received,High,Resolved,2026-05-30,2026-06-02,A003
+CQ058,C096,Refund,Refund not received,High,Resolved,2026-03-27,2026-04-01,A005
+CQ059,C033,Refund,Refund not received,High,Resolved,2025-12-29,2026-01-05,A002
+CQ060,C069,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-16,2026-09-21,A002
+CQ061,C098,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-20,2026-04-24,A005
+CQ062,C023,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-15,2026-09-19,A003
+CQ063,C007,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-25,2026-03-27,A005
+CQ064,C002,Refund,Refund not received,High,Resolved,2026-10-20,2026-10-27,A005
+CQ065,C007,Refund,Refund not received,High,Resolved,2026-04-22,2026-04-29,A003
+CQ066,C010,Account,Want to update account details,Low,Resolved,2026-10-26,2026-10-27,A005
+CQ067,C039,Delivery,Order delivery is delayed,Medium,Pending,2026-10-07,,A001
+CQ068,C080,Account,Want to update account details,,Resolved,2026-03-13,2026-03-19,A002
+CQ069,C076,Login,Unable to login to account,Low,Resolved,2026-05-07,2026-05-14,A004
+CQ070,C095,Refund,Refund not received,High,Resolved,2026-02-09,2026-02-09,A001
+CQ071,C011,Account,Want to update account details,Medium,Resolved,2026-02-06,2026-02-09,A002
+CQ072,C053,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-16,2026-03-17,A004
+CQ073,C091,Delivery,Order delivery is delayed,Low,Resolved,2026-07-27,2026-07-27,A003
+CQ074,C081,Delivery,Order delivery is delayed,Low,Pending,2026-11-17,,A005
+CQ075,C083,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-20,2026-05-21,A002
+CQ076,C040,Product,Need product information,Medium,Resolved,2026-11-17,2026-11-17,A005
+CQ077,C039,Login,Unable to login to account,Low,Resolved,2026-05-13,2026-05-14,A004
+CQ078,C056,Account,Want to update account details,Low,Resolved,2026-05-13,2026-05-14,A003
+CQ079,C074,Delivery,Order delivery is delayed,Medium,Pending,2026-11-07,,A005
+CQ080,C023,Account,Want to update account details,Low,Pending,2026-03-03,,A004
+CQ081,C056,Delivery,Order delivery is delayed,Low,Pending,2026-08-03,,A004
+CQ082,C086,Account,Want to update account details,Low,Resolved,2026-06-28,2026-07-04,A001
+CQ083,C052,Product,Need product information,Low,Resolved,2026-05-27,2026-06-03,A005
+CQ084,C015,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-08,2026-11-13,A004
+CQ085,C025,Product,Need product information,Medium,Resolved,2026-01-21,2026-01-28,A005
+CQ086,C027,Refund,Refund not received,High,Pending,2026-04-12,,A003
+CQ087,C081,Delivery,Order delivery is delayed,Low,Resolved,2026-05-13,2026-05-20,A005
+CQ088,C012,Login,Unable to login to account,Medium,Resolved,2026-07-17,2026-07-17,A002
+CQ089,C020,Account,Want to update account details,Medium,Resolved,2026-05-01,2026-05-02,A004
+CQ090,C062,Account,Want to update account details,Low,Resolved,2026-04-07,2026-04-11,A004
+CQ091,C077,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-16,2026-03-18,A005
+CQ092,C054,Login,Unable to login to account,Medium,Pending,2026-11-18,,A003
+CQ093,C076,Account,Want to update account details,Low,Pending,2026-12-22,,A005
+CQ094,C045,Account,Want to update account details,Low,Resolved,2026-10-08,2026-10-15,A003
+CQ095,C090,Delivery,Order delivery is delayed,Low,Pending,2026-05-04,,A002
+CQ096,C061,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-27,2026-05-27,A004
+CQ097,C005,Refund,Refund not received,High,Resolved,2026-01-18,2026-01-20,A002
+CQ098,C059,Delivery,Order delivery is delayed,Low,Resolved,2026-11-02,2026-11-09,A001
+CQ099,C034,Delivery,Order delivery is delayed,Low,Resolved,2026-01-22,2026-01-24,A003
+CQ100,C087,Delivery,Order delivery is delayed,Low,Pending,2026-01-25,,A005
+CQ101,C005,Refund,Refund not received,High,Pending,2026-07-14,,A005
+CQ102,C096,Payment,Payment deducted but order not confirmed,High,Pending,2026-02-03,,A001
+CQ103,C089,Refund,Refund not received,High,Resolved,2026-11-03,2026-11-04,A003
+CQ104,C048,Product,Need product information,Medium,Resolved,2026-07-10,2026-07-10,A004
+CQ105,C024,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-27,2026-04-02,A002
+CQ106,C031,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-14,2026-02-20,A004
+CQ107,C059,Product,Need product information,Medium,Resolved,2026-08-27,2026-09-03,A003
+CQ108,C045,Delivery,Order delivery is delayed,Low,Resolved,2026-07-29,2026-07-31,A005
+CQ109,C039,Refund,Refund not received,High,Resolved,2026-05-20,2026-05-24,A002
+CQ110,C046,Account,Want to update account details,Low,Resolved,2026-10-30,2026-11-02,A005
+CQ111,C085,Refund,Refund not received,High,Resolved,2025-12-30,2026-01-03,A004
+CQ112,C096,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-09,,A004
+CQ113,C025,Login,Unable to login to account,Low,Resolved,2026-08-28,2026-09-02,A005
+CQ114,C081,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-20,2026-01-22,A001
+CQ115,C094,Refund,Refund not received,High,Resolved,2026-05-12,2026-05-12,A002
+CQ116,C023,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-25,2026-07-30,A002
+CQ117,C035,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-22,2026-03-27,A002
+CQ118,C044,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-21,2026-04-25,A001
+CQ119,C029,Refund,Refund not received,High,Pending,2026-11-15,,A004
+CQ120,C069,Account,Want to update account details,Low,Resolved,2026-11-07,2026-11-13,A001
+CQ121,C082,Refund,Refund not received,High,Resolved,2026-01-13,2026-01-17,A003
+CQ122,C072,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-26,2026-09-02,A003
+CQ123,C060,Product,Need product information,Medium,Resolved,2026-01-26,2026-01-27,A003
+CQ124,C039,Delivery,Order delivery is delayed,Medium,Pending,2026-10-13,,A004
+CQ125,C048,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-25,2026-08-27,A005
+CQ126,C063,Refund,Refund not received,High,Resolved,2026-10-05,2026-10-11,A005
+CQ127,C028,Refund,Refund not received,High,Resolved,2026-08-02,2026-08-02,A004
+CQ128,C088,Refund,Refund not received,High,Resolved,2026-08-25,2026-08-30,A003
+CQ129,C016,Delivery,Order delivery is delayed,Low,Resolved,2026-11-22,2026-11-28,A004
+CQ130,C043,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-06,2026-09-06,A002
+CQ131,C030,Account,Want to update account details,Medium,Resolved,2026-11-18,2026-11-21,A003
+CQ132,C070,Login,Unable to login to account,Medium,Pending,2026-08-04,,A003
+CQ133,C046,Login,Unable to login to account,Medium,Resolved,2026-01-19,2026-01-19,A002
+CQ134,C095,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-25,2026-09-29,A004
+CQ135,C066,Delivery,Order delivery is delayed,Medium,Pending,2026-04-24,,A005
+CQ136,C006,Payment,Payment deducted but order not confirmed,High,Pending,2026-04-10,,A005
+CQ137,C062,Refund,Refund not received,High,Resolved,2026-01-28,2026-01-28,A004
+CQ138,C057,Refund,Refund not received,High,Resolved,2026-10-29,2026-11-05,A001
+CQ139,C036,Product,Need product information,Low,Resolved,2026-02-15,2026-02-17,A005
+CQ140,C078,Delivery,Order delivery is delayed,Low,Resolved,2026-06-11,2026-06-15,A004
+CQ141,C084,Payment,Payment deducted but order not confirmed,High,Pending,2025-12-29,,A005
+CQ142,C053,Delivery,Order delivery is delayed,Medium,Pending,2026-05-17,,A003
+CQ143,C041,Login,Unable to login to account,Low,Resolved,2026-05-25,2026-05-26,A003
+CQ144,C011,Refund,Refund not received,High,Resolved,2026-10-06,2026-10-13,A001
+CQ145,C076,Refund,Refund not received,High,Resolved,2026-06-16,2026-06-18,A005
+CQ146,C097,Delivery,Order delivery is delayed,Medium,Pending,2026-05-27,,A004
+CQ147,C074,Product,Need product information,Medium,Resolved,2026-07-29,2026-08-02,A005
+CQ148,C014,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-21,2026-01-28,A003
+CQ149,C055,Product,Need product information,Low,Resolved,2026-10-26,2026-10-30,A005
+CQ150,C035,Account,Want to update account details,Medium,Resolved,2026-02-15,2026-02-19,A003
+CQ151,C073,Product,Need product information,Low,Pending,2026-12-20,,A004
+CQ152,C068,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-02,2026-02-02,A002
+CQ153,C040,Refund,Refund not received,High,Resolved,2026-05-05,2026-05-10,A003
+CQ154,C080,Login,Unable to login to account,Medium,Resolved,2026-11-27,2026-11-29,A001
+CQ155,C057,Delivery,Order delivery is delayed,Low,Resolved,2026-05-11,2026-05-17,A004
+CQ156,C015,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-05,2026-04-06,A003
+CQ157,C051,Delivery,Order delivery is delayed,Low,Resolved,2026-03-29,2026-04-02,A005
+CQ158,C099,Payment,Payment deducted but order not confirmed,High,Pending,2026-09-10,,A002
+CQ159,C096,Login,Unable to login to account,Low,Resolved,2026-07-09,2026-07-10,A004
+CQ160,C086,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-12,2026-06-15,A003
+CQ161,C010,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-02,2026-12-08,A003
+CQ162,C052,Delivery,Order delivery is delayed,Low,Resolved,2025-12-25,2025-12-31,A001
+CQ163,C047,Account,Want to update account details,Medium,Pending,2026-02-10,,A001
+CQ164,C052,Refund,Refund not received,High,Resolved,2026-10-30,2026-11-02,A005
+CQ165,C100,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-18,2026-07-23,A002
+CQ166,C025,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-02,2026-02-03,A003
+CQ167,C019,Refund,Refund not received,High,Resolved,2026-01-27,2026-01-29,A003
+CQ168,C084,Payment,Payment deducted but order not confirmed,High,Pending,2026-02-18,,A001
+CQ169,C073,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-05,2026-02-12,A005
+CQ170,C081,Refund,Refund not received,High,Pending,2026-03-09,,A003
+CQ171,C039,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-19,2026-11-26,A003
+CQ172,C058,Delivery,Order delivery is delayed,Low,Resolved,2026-04-08,2026-04-09,A001
+CQ173,C012,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-30,2026-07-31,A005
+CQ174,C074,Delivery,Order delivery is delayed,Low,Resolved,2026-05-01,2026-05-01,A002
+CQ175,C058,Refund,Refund not received,High,Pending,2026-04-24,,A001
+CQ176,C091,Login,Unable to login to account,Low,Resolved,2026-11-10,2026-11-12,A004
+CQ177,C050,Account,Want to update account details,Medium,Pending,2026-06-20,,A004
+CQ178,C013,Login,Unable to login to account,Medium,Resolved,2026-02-03,2026-02-08,A005
+CQ179,C075,Delivery,Order delivery is delayed,Low,Resolved,2026-08-16,2026-08-18,A002
+CQ180,C091,Product,Need product information,Low,Resolved,2026-01-22,2026-01-28,A001
+CQ181,C086,Refund,Refund not received,High,Pending,2026-06-14,,A005
+CQ182,C003,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-14,2026-01-20,A003
+CQ183,C063,Refund,Refund not received,High,Pending,2026-09-05,,A002
+CQ184,C013,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-14,2026-10-16,A005
+CQ185,C080,Login,Unable to login to account,Medium,Pending,2026-01-19,,A002
+CQ186,C099,Delivery,Order delivery is delayed,Medium,Pending,2026-10-01,,A005
+CQ187,C087,Login,Unable to login to account,Medium,Resolved,2026-05-13,2026-05-13,A002
+CQ188,C040,Account,Want to update account details,Low,Resolved,2026-05-08,2026-05-11,A004
+CQ189,C037,Product,Need product information,Medium,Resolved,2026-06-18,2026-06-25,A004
+CQ190,C018,Delivery,Order delivery is delayed,Low,Pending,2026-10-02,,A003
+CQ191,C014,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-21,2026-04-26,A005
+CQ192,C066,Product,Need product information,Low,Resolved,2026-11-11,2026-11-13,A002
+CQ193,C004,Login,Unable to login to account,Medium,Pending,2026-09-01,,A004
+CQ194,C011,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-10,2026-04-15,A003
+CQ195,C084,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-13,,A003
+CQ196,C061,Login,Unable to login to account,Medium,Pending,2026-12-04,,A002
+CQ197,C003,Login,Unable to login to account,Low,Pending,2026-05-08,,A003
+CQ198,C037,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-08,2026-10-14,A002
+CQ199,C080,Refund,Refund not received,High,Resolved,2026-11-29,2026-12-02,A004
+CQ200,C074,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-12,2026-04-12,A002
+CQ201,C031,Delivery,Order delivery is delayed,Low,Resolved,2026-05-18,2026-05-18,A005
+CQ202,C047,Refund,Refund not received,High,Resolved,2026-01-17,2026-01-18,A001
+CQ203,C050,Account,Want to update account details,Medium,Resolved,2026-06-07,2026-06-14,A003
+CQ204,C045,Payment,Payment deducted but order not confirmed,High,Pending,2026-12-15,,A002
+CQ205,C046,Delivery,Order delivery is delayed,Medium,Resolved,2026-03-01,2026-03-06,A005
+CQ206,C088,Refund,Refund not received,High,Pending,2026-01-28,,A004
+CQ207,C009,Account,Want to update account details,Low,Pending,2026-02-03,,A004
+CQ208,C006,Payment,Payment deducted but order not confirmed,High,Pending,2026-09-11,,A003
+CQ209,C097,Account,Want to update account details,Low,Resolved,2026-03-20,2026-03-27,A002
+CQ210,C048,Refund,Refund not received,High,Resolved,2026-11-29,2026-12-04,A004
+CQ211,C064,Product,Need product information,Low,Pending,2026-06-09,,A004
+CQ212,C094,Refund,Refund not received,High,Pending,2026-04-02,,A004
+CQ213,C042,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-18,2026-02-20,A001
+CQ214,C078,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-19,2026-01-23,A004
+CQ215,C094,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-10,2026-05-15,A003
+CQ216,C082,Delivery,Order delivery is delayed,Low,Resolved,2026-08-05,2026-08-05,A004
+CQ217,C019,Refund,Refund not received,High,Pending,2026-01-10,,A005
+CQ218,C100,Delivery,Order delivery is delayed,Low,Resolved,2026-12-06,2026-12-08,A003
+CQ219,C087,Refund,Refund not received,High,Resolved,2026-03-08,2026-03-08,A004
+CQ220,C068,Account,Want to update account details,Low,Resolved,2026-05-10,2026-05-11,A003
+CQ221,C015,Refund,Refund not received,High,Resolved,2026-01-25,2026-01-29,A001
+CQ222,C016,Delivery,Order delivery is delayed,Low,Pending,2026-04-02,,A003
+CQ223,C063,Login,Unable to login to account,Low,Resolved,2026-09-05,2026-09-09,A002
+CQ224,C092,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-16,2026-11-23,A004
+CQ225,C071,Account,Want to update account details,Low,Resolved,2026-01-16,2026-01-21,A005
+CQ226,C090,Refund,Refund not received,High,Resolved,2026-07-23,2026-07-25,A002
+CQ227,C031,Login,Unable to login to account,Medium,Pending,2026-10-22,,A004
+CQ228,C071,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-15,2026-03-20,A002
+CQ229,C092,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-20,2026-11-24,A004
+CQ230,C041,Delivery,Order delivery is delayed,Low,Resolved,2026-03-04,2026-03-05,A001
+CQ231,C100,Refund,Refund not received,High,Resolved,2026-01-09,2026-01-14,A005
+CQ232,C008,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-18,2026-10-24,A001
+CQ233,C091,Delivery,Order delivery is delayed,Low,Resolved,2026-09-30,2026-10-02,A002
+CQ234,C033,Refund,Refund not received,High,Pending,2026-04-02,,A002
+CQ235,C012,Delivery,Order delivery is delayed,Low,Resolved,2026-10-20,2026-10-24,A005
+CQ236,C073,Delivery,Order delivery is delayed,Medium,Pending,2026-09-27,,A001
+CQ237,C099,Login,Unable to login to account,,Pending,2026-11-12,,A005
+CQ238,C004,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-07,2026-09-13,A004
+CQ239,C088,Product,Need product information,Low,Resolved,2026-01-29,2026-02-02,A004
+CQ240,C054,Refund,Refund not received,High,Resolved,2026-11-16,2026-11-16,A004
+CQ241,C092,Refund,Refund not received,High,Resolved,2026-07-02,2026-07-04,A003
+CQ242,C066,Delivery,Order delivery is delayed,Low,Pending,2026-06-02,,A005
+CQ243,C058,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-22,2026-08-29,A002
+CQ244,C079,Payment,Payment deducted but order not confirmed,High,Pending,2026-11-28,,A004
+CQ245,C093,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-03,,A003
+CQ246,C060,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-03,,A004
+CQ247,C065,Product,Need product information,Low,Pending,2026-12-12,,A004
+CQ248,C037,Account,Want to update account details,Medium,Resolved,2026-02-28,2026-03-05,A004
+CQ249,C056,Delivery,Order delivery is delayed,Low,Pending,2026-07-30,,A002
+CQ250,C007,Product,Need product information,Low,Resolved,2026-05-31,2026-06-05,A005
+CQ251,C065,Delivery,Order delivery is delayed,Low,Resolved,2026-03-15,2026-03-19,A004
+CQ252,C013,Login,Unable to login to account,Low,Resolved,2026-02-07,2026-02-08,A004
+CQ253,C026,Refund,Refund not received,High,Pending,2026-07-03,,A005
+CQ254,C043,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-30,2026-11-30,A004
+CQ255,C079,Delivery,Order delivery is delayed,Medium,Resolved,2026-02-16,2026-02-18,A003
+CQ256,C065,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-11,2026-02-15,A005
+CQ257,C087,Delivery,Order delivery is delayed,Low,Resolved,2026-04-24,2026-04-24,A001
+CQ258,C034,Account,Want to update account details,Low,Resolved,2026-01-05,2026-01-05,A005
+CQ259,C081,Delivery,Order delivery is delayed,Medium,Resolved,2026-02-28,2026-03-07,A005
+CQ260,C090,Login,Unable to login to account,Low,Resolved,2026-10-09,2026-10-12,A001
+CQ261,C053,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-12,2026-05-17,A002
+CQ262,C095,Refund,Refund not received,High,Pending,2026-02-13,,A001
+CQ263,C062,Delivery,Order delivery is delayed,Medium,Pending,2026-03-11,,A005
+CQ264,C044,Refund,Refund not received,High,Pending,2026-09-26,,A005
+CQ265,C025,Refund,Refund not received,High,Resolved,2026-01-09,2026-01-13,A002
+CQ266,C039,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-24,,A003
+CQ267,C093,Delivery,Order delivery is delayed,Low,Resolved,2026-07-14,2026-07-21,A003
+CQ268,C051,Refund,Refund not received,High,Pending,2026-03-05,,A003
+CQ269,C092,Account,Want to update account details,Medium,Resolved,2026-07-28,2026-07-28,A001
+CQ270,C028,Refund,Refund not received,High,Resolved,2026-05-11,2026-05-15,A002
+CQ271,C079,Login,Unable to login to account,Low,Resolved,2026-03-11,2026-03-15,A005
+CQ272,C007,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-28,2026-12-01,A001
+CQ273,C018,Refund,Refund not received,High,Resolved,2026-04-26,2026-04-27,A001
+CQ274,C026,Account,Want to update account details,Medium,Resolved,2026-05-29,2026-06-05,A003
+CQ275,C012,Refund,Refund not received,High,Pending,2026-01-27,,A005
+CQ276,C023,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-04,2026-12-06,A001
+CQ277,C038,Account,Want to update account details,Low,Pending,2026-04-14,,A001
+CQ278,C043,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-08,,A003
+CQ279,C018,Refund,Refund not received,High,Pending,2026-01-29,,A005
+CQ280,C094,Refund,Refund not received,High,Resolved,2026-09-16,2026-09-17,A004
+CQ281,C073,Delivery,Order delivery is delayed,Medium,Pending,2026-12-16,,A002
+CQ282,C066,Payment,Payment deducted but order not confirmed,High,Pending,2026-01-30,,A003
+CQ283,C018,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-15,2026-01-16,A004
+CQ284,C031,Refund,Refund not received,High,Resolved,2026-08-18,2026-08-18,A004
+CQ285,C047,Login,Unable to login to account,Low,Resolved,2026-07-22,2026-07-22,A002
+CQ286,C052,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-24,2026-10-31,A005
+CQ287,C038,Product,Need product information,Low,Resolved,2026-01-04,2026-01-05,A003
+CQ288,C096,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-16,2026-10-23,A005
+CQ289,C086,Refund,Refund not received,High,Pending,2025-12-29,,A002
+CQ290,C047,Login,Unable to login to account,Medium,Resolved,2026-03-29,2026-04-05,A001
+CQ291,C020,Product,Need product information,Medium,Resolved,2026-11-22,2026-11-25,A002
+CQ292,C027,Refund,Refund not received,High,Resolved,2026-04-01,2026-04-08,A005
+CQ293,C059,Refund,Refund not received,High,Pending,2026-04-06,,A002
+CQ294,C087,Delivery,Order delivery is delayed,Low,Resolved,2026-03-10,2026-03-10,A003
+CQ295,C075,Delivery,Order delivery is delayed,Low,Resolved,2026-08-15,2026-08-15,A001
+CQ296,C008,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-30,2026-07-01,A001
+CQ297,C099,Account,Want to update account details,Low,Resolved,2026-12-07,2026-12-11,A002
+CQ298,C049,Login,Unable to login to account,Low,Resolved,2026-06-15,2026-06-21,A004
+CQ299,C045,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-19,2026-01-21,A001
+CQ300,C094,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-23,2026-03-29,A002
+CQ301,C070,Login,Unable to login to account,Medium,Resolved,2026-07-24,2026-07-31,A004
+CQ302,C036,Delivery,Order delivery is delayed,Medium,Resolved,2026-08-19,2026-08-26,A002
+CQ303,C003,Account,Want to update account details,Medium,Resolved,2026-12-07,2026-12-13,A002
+CQ304,C087,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-02,2026-11-02,A001
+CQ305,C070,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-01,2026-12-07,A002
+CQ306,C094,Login,Unable to login to account,Medium,Resolved,2026-10-13,2026-10-17,A005
+CQ307,C019,Refund,Refund not received,High,Resolved,2026-02-20,2026-02-25,A005
+CQ308,C076,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-23,2026-07-27,A002
+CQ309,C045,Delivery,Order delivery is delayed,Low,Resolved,2026-03-14,2026-03-21,A004
+CQ310,C039,Login,Unable to login to account,Low,Resolved,2026-01-01,2026-01-07,A004
+CQ311,C029,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-23,2026-03-30,A003
+CQ312,C054,Product,Need product information,Medium,Resolved,2026-04-30,2026-04-30,A005
+CQ313,C083,Delivery,Order delivery is delayed,Low,Resolved,2026-08-21,2026-08-25,A001
+CQ314,C049,Product,Need product information,Low,Resolved,2026-11-06,2026-11-09,A005
+CQ315,C043,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-18,2026-09-21,A003
+CQ316,C016,Account,Want to update account details,Medium,Pending,2026-09-06,,A004
+CQ317,C100,Product,Need product information,Medium,Resolved,2026-06-03,2026-06-06,A003
+CQ318,C047,Refund,Refund not received,High,Resolved,2026-03-25,2026-03-30,A005
+CQ319,C041,Product,Need product information,Low,Pending,2026-11-03,,A002
+CQ320,C029,Refund,Refund not received,High,Resolved,2026-05-26,2026-05-26,A002
+CQ321,C026,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-15,2026-03-21,A003
+CQ322,C084,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-07,2026-03-10,A003
+CQ323,C094,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-17,2026-04-24,A003
+CQ324,C070,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-19,2026-03-26,A001
+CQ325,C053,Delivery,Order delivery is delayed,Medium,Pending,2026-01-15,,A002
+CQ326,C065,Product,Need product information,Medium,Resolved,2026-11-19,2026-11-21,A004
+CQ327,C003,Refund,Refund not received,High,Resolved,2026-02-10,2026-02-17,A001
+CQ328,C036,Delivery,Order delivery is delayed,,Resolved,2026-12-17,2026-12-17,A005
+CQ329,C023,Account,Want to update account details,Medium,Pending,2026-04-10,,A001
+CQ330,C033,Product,Need product information,Medium,Resolved,2026-08-22,2026-08-25,A003
+CQ331,C052,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-03,2026-06-04,A004
+CQ332,C084,Delivery,Order delivery is delayed,Medium,Resolved,2026-07-23,2026-07-24,A001
+CQ333,C008,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-12,2026-06-18,A001
+CQ334,C043,Delivery,Order delivery is delayed,Medium,Resolved,2026-04-12,2026-04-18,A005
+CQ335,C089,Account,Want to update account details,Medium,Resolved,2026-03-28,2026-03-28,A005
+CQ336,C036,Refund,Refund not received,High,Resolved,2026-11-30,2026-12-01,A005
+CQ337,C027,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-23,2026-09-28,A005
+CQ338,C039,Payment,Payment deducted but order not confirmed,High,Pending,2025-12-24,,A002
+CQ339,C095,Delivery,Order delivery is delayed,Low,Resolved,2026-01-11,2026-01-16,A002
+CQ340,C056,Login,Unable to login to account,Medium,Resolved,2026-04-11,2026-04-16,A002
+CQ341,C042,Login,Unable to login to account,Low,Pending,2026-02-17,,A001
+CQ342,C049,Delivery,Order delivery is delayed,Low,Resolved,2026-04-16,2026-04-19,A004
+CQ343,C080,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-27,2026-03-05,A003
+CQ344,C092,Login,Unable to login to account,Medium,Resolved,2026-11-11,2026-11-15,A002
+CQ345,C040,Delivery,Order delivery is delayed,Low,Resolved,2026-06-22,2026-06-23,A004
+CQ346,C024,Refund,Refund not received,High,Resolved,2026-08-07,2026-08-08,A004
+CQ347,C012,Refund,Refund not received,High,Resolved,2026-03-14,2026-03-20,A003
+CQ348,C050,Delivery,Order delivery is delayed,Low,Resolved,2026-06-09,2026-06-09,A001
+CQ349,C022,Delivery,Order delivery is delayed,Medium,Resolved,2026-03-06,2026-03-08,A002
+CQ350,C022,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-08,2026-08-15,A004
+CQ351,C047,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-23,,A003
+CQ352,C018,Account,Want to update account details,Low,Resolved,2026-02-22,2026-02-25,A003
+CQ353,C049,Payment,Payment deducted but order not confirmed,High,Pending,2026-06-04,,A003
+CQ354,C078,Refund,Refund not received,High,Resolved,2026-05-17,2026-05-19,A002
+CQ355,C038,Refund,Refund not received,High,Pending,2026-09-24,,A004
+CQ356,C051,Account,Want to update account details,Medium,Resolved,2026-07-10,2026-07-16,A003
+CQ357,C070,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-10,2026-03-13,A002
+CQ358,C038,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-01,2026-05-04,A001
+CQ359,C039,Login,Unable to login to account,Low,Resolved,2026-01-13,2026-01-20,A002
+CQ360,C010,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-06,,A004
+CQ361,C089,Account,Want to update account details,Low,Resolved,2026-02-28,2026-03-06,A004
+CQ362,C032,Delivery,Order delivery is delayed,Low,Resolved,2025-12-29,2025-12-30,A003
+CQ363,C083,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-13,2026-02-13,A004
+CQ364,C034,Account,Want to update account details,Low,Resolved,2026-05-17,2026-05-18,A002
+CQ365,C099,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-09,2026-05-14,A005
+CQ366,C038,Delivery,Order delivery is delayed,Medium,Resolved,2026-06-30,2026-06-30,A004
+CQ367,C044,Product,Need product information,Medium,Resolved,2026-10-25,2026-10-27,A004
+CQ368,C093,Login,Unable to login to account,Low,Resolved,2026-06-28,2026-07-05,A004
+CQ369,C015,Refund,Refund not received,High,Pending,2026-07-23,,A001
+CQ370,C095,Product,Need product information,Medium,Pending,2026-01-11,,A002
+CQ371,C030,Delivery,Order delivery is delayed,Medium,Pending,2026-07-07,,A004
+CQ372,C095,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-30,2026-02-05,A005
+CQ373,C091,Product,Need product information,Low,Resolved,2026-02-23,2026-03-01,A002
+CQ374,C069,Payment,Payment deducted but order not confirmed,High,Resolved,2025-12-28,2025-12-29,A002
+CQ375,C086,Refund,Refund not received,High,Resolved,2026-09-14,2026-09-21,A004
+CQ376,C076,Delivery,Order delivery is delayed,Low,Resolved,2026-02-21,2026-02-27,A001
+CQ377,C091,Refund,Refund not received,High,Pending,2026-05-03,,A003
+CQ378,C031,Product,Need product information,Medium,Resolved,2026-01-13,2026-01-15,A003
+CQ379,C054,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-15,2026-06-17,A005
+CQ380,C082,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-10,2026-06-16,A005
+CQ381,C018,Delivery,Order delivery is delayed,Medium,Resolved,2026-03-14,2026-03-16,A002
+CQ382,C002,Refund,Refund not received,High,Pending,2026-05-07,,A004
+CQ383,C063,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-10,2026-06-17,A004
+CQ384,C004,Delivery,Order delivery is delayed,Low,Resolved,2026-04-17,2026-04-19,A002
+CQ385,C022,Refund,Refund not received,High,Resolved,2026-08-05,2026-08-08,A004
+CQ386,C035,Delivery,Order delivery is delayed,Low,Resolved,2026-03-17,2026-03-18,A005
+CQ387,C057,Login,Unable to login to account,Low,Pending,2026-03-21,,A005
+CQ388,C084,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-20,2026-05-21,A002
+CQ389,C012,Refund,Refund not received,High,Resolved,2026-12-07,2026-12-14,A004
+CQ390,C076,Product,Need product information,Medium,Pending,2026-08-24,,A003
+CQ391,C027,Product,Need product information,Low,Pending,2026-09-30,,A001
+CQ392,C091,Delivery,Order delivery is delayed,Low,Resolved,2026-02-21,2026-02-23,A003
+CQ393,C097,Refund,Refund not received,High,Resolved,2026-08-09,2026-08-10,A004
+CQ394,C017,Product,Need product information,Low,Resolved,2026-01-22,2026-01-24,A002
+CQ395,C087,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-12,,A004
+CQ396,C049,Refund,Refund not received,High,Resolved,2026-03-03,2026-03-07,A004
+CQ397,C036,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-06,2026-11-12,A003
+CQ398,C100,Refund,Refund not received,High,Resolved,2026-04-18,2026-04-23,A001
+CQ399,C069,Delivery,Order delivery is delayed,Low,Pending,2026-02-01,,A004
+CQ400,C042,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-18,2026-05-21,A003
+CQ401,C063,Refund,Refund not received,High,Resolved,2026-03-03,2026-03-05,A003
+CQ402,C059,Product,Need product information,Medium,Resolved,2026-11-30,2026-12-01,A001
+CQ403,C055,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-04,2026-10-11,A002
+CQ404,C036,Account,Want to update account details,Medium,Resolved,2026-01-25,2026-01-29,A001
+CQ405,C084,Delivery,Order delivery is delayed,Low,Resolved,2026-11-11,2026-11-16,A002
+CQ406,C097,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-06,2026-02-10,A002
+CQ407,C062,Refund,Refund not received,High,Resolved,2026-11-07,2026-11-08,A001
+CQ408,C090,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-30,2026-09-06,A003
+CQ409,C030,Login,Unable to login to account,Low,Resolved,2026-01-02,2026-01-04,A004
+CQ410,C039,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-01,2026-11-02,A002
+CQ411,C073,Refund,Refund not received,High,Resolved,2026-10-16,2026-10-18,A001
+CQ412,C081,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-12,2026-05-17,A002
+CQ413,C018,Product,Need product information,Low,Pending,2026-09-03,,A001
+CQ414,C018,Delivery,Order delivery is delayed,Low,Resolved,2026-06-27,2026-07-03,A002
+CQ415,C077,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-10,2026-11-13,A005
+CQ416,C085,Refund,Refund not received,High,Pending,2026-01-04,,A003
+CQ417,C038,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-16,2026-02-19,A001
+CQ418,C064,Login,Unable to login to account,Medium,Resolved,2026-04-14,2026-04-20,A005
+CQ419,C017,Payment,Payment deducted but order not confirmed,High,Pending,2026-12-17,,A004
+CQ420,C099,Product,Need product information,Low,Pending,2026-06-19,,A001
+CQ421,C006,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-19,2026-11-19,A001
+CQ422,C065,Account,Want to update account details,Low,Resolved,2026-04-08,2026-04-12,A004
+CQ423,C069,Refund,Refund not received,High,Resolved,2026-06-01,2026-06-02,A005
+CQ424,C027,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-11,2026-11-15,A002
+CQ425,C056,Delivery,Order delivery is delayed,Low,Resolved,2026-02-26,2026-02-27,A002
+CQ426,C079,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-09,2026-11-15,A005
+CQ427,C091,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-16,2026-01-18,A002
+CQ428,C093,Delivery,Order delivery is delayed,Medium,Resolved,2026-04-13,2026-04-18,A003
+CQ429,C016,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-20,2026-10-24,A001
+CQ430,C034,Refund,Refund not received,High,Resolved,2026-05-18,2026-05-22,A005
+CQ431,C073,Delivery,Order delivery is delayed,Low,Resolved,2026-05-04,2026-05-09,A002
+CQ432,C087,Refund,Refund not received,High,Pending,2026-08-15,,A001
+CQ433,C002,Payment,Payment deducted but order not confirmed,,Resolved,2026-04-07,2026-04-07,A002
+CQ434,C023,Payment,Payment deducted but order not confirmed,High,Pending,2026-06-20,,A001
+CQ435,C093,Delivery,Order delivery is delayed,Low,Resolved,2026-08-31,2026-09-05,A003
+CQ436,C087,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-14,2026-11-19,A001
+CQ437,C009,Payment,Payment deducted but order not confirmed,High,Pending,2026-04-03,,A004
+CQ438,C002,Product,Need product information,Low,Resolved,2026-07-09,2026-07-10,A003
+CQ439,C032,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-10,2026-03-14,A004
+CQ440,C070,Refund,Refund not received,High,Resolved,2026-04-15,2026-04-18,A002
+CQ441,C045,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-28,2026-05-28,A001
+CQ442,C094,Account,Want to update account details,Medium,Pending,2026-01-21,,A003
+CQ443,C008,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-27,2026-03-30,A002
+CQ444,C067,Delivery,Order delivery is delayed,Medium,Pending,2026-12-01,,A004
+CQ445,C065,Delivery,Order delivery is delayed,Low,Resolved,2026-05-03,2026-05-04,A002
+CQ446,C017,Delivery,Order delivery is delayed,Low,Resolved,2026-11-15,2026-11-15,A002
+CQ447,C095,Refund,Refund not received,High,Resolved,2026-07-15,2026-07-21,A003
+CQ448,C026,Refund,Refund not received,High,Resolved,2026-08-06,2026-08-09,A002
+CQ449,C060,Login,Unable to login to account,Medium,Resolved,2026-10-05,2026-10-06,A003
+CQ450,C027,Refund,Refund not received,High,Pending,2026-03-24,,A004
+CQ451,C088,Refund,Refund not received,High,Resolved,2026-08-10,2026-08-11,A003
+CQ452,C092,Login,Unable to login to account,Medium,Resolved,2026-09-04,2026-09-09,A002
+CQ453,C034,Account,Want to update account details,Low,Resolved,2026-04-05,2026-04-05,A002
+CQ454,C071,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-30,2026-06-06,A002
+CQ455,C008,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-01,2026-11-03,A002
+CQ456,C083,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-01,2026-06-06,A001
+CQ457,C026,Delivery,Order delivery is delayed,Low,Pending,2026-11-15,,A004
+CQ458,C060,Login,Unable to login to account,Medium,Resolved,2026-07-07,2026-07-08,A001
+CQ459,C051,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-05,,A004
+CQ460,C028,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-08,2026-01-14,A002
+CQ461,C080,Payment,Payment deducted but order not confirmed,,Resolved,2026-05-09,2026-05-11,A005
+CQ462,C071,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-25,2026-08-01,A004
+CQ463,C026,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-02,2026-08-08,A005
+CQ464,C092,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-20,,A003
+CQ465,C065,Refund,Refund not received,,Pending,2026-04-19,,A003
+CQ466,C029,Refund,Refund not received,High,Resolved,2026-09-22,2026-09-22,A001
+CQ467,C099,Product,Need product information,Low,Resolved,2026-11-24,2026-12-01,A005
+CQ468,C035,Account,Want to update account details,Medium,Resolved,2026-11-02,2026-11-05,A005
+CQ469,C023,Login,Unable to login to account,,Resolved,2026-09-02,2026-09-08,A002
+CQ470,C004,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-14,,A003
+CQ471,C064,Account,Want to update account details,Medium,Pending,2026-03-10,,A005
+CQ472,C030,Refund,Refund not received,High,Resolved,2026-04-16,2026-04-16,A005
+CQ473,C079,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-29,2026-04-05,A002
+CQ474,C019,Login,Unable to login to account,Low,Resolved,2026-09-24,2026-09-29,A005
+CQ475,C048,Delivery,Order delivery is delayed,Medium,Pending,2026-10-28,,A004
+CQ476,C021,Delivery,Order delivery is delayed,Low,Resolved,2026-07-22,2026-07-27,A004
+CQ477,C072,Login,Unable to login to account,Low,Resolved,2026-01-25,2026-01-30,A005
+CQ478,C094,Login,Unable to login to account,Medium,Resolved,2026-01-17,2026-01-19,A003
+CQ479,C099,Payment,Payment deducted but order not confirmed,High,Pending,2026-12-23,,A005
+CQ480,C079,Payment,Payment deducted but order not confirmed,High,Pending,2026-02-18,,A002
+CQ481,C010,Delivery,Order delivery is delayed,Medium,Resolved,2026-04-13,2026-04-15,A002
+CQ482,C012,Refund,Refund not received,High,Resolved,2026-07-13,2026-07-15,A003
+CQ483,C009,Refund,Refund not received,High,Resolved,2026-08-10,2026-08-13,A003
+CQ484,C057,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-29,2026-10-29,A004
+CQ485,C049,Account,Want to update account details,Low,Resolved,2026-04-15,2026-04-21,A001
+CQ486,C005,Login,Unable to login to account,Medium,Resolved,2026-10-01,2026-10-08,A003
+CQ487,C022,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-12,2026-08-13,A004
+CQ488,C079,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-15,2026-11-16,A004
+CQ489,C056,Delivery,Order delivery is delayed,Low,Resolved,2026-01-23,2026-01-25,A002
+CQ490,C053,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-07,,A005
+CQ491,C013,Delivery,Order delivery is delayed,Low,Resolved,2026-01-19,2026-01-23,A001
+CQ492,C047,Refund,Refund not received,High,Resolved,2026-03-17,2026-03-24,A001
+CQ493,C004,Refund,Refund not received,High,Resolved,2026-07-26,2026-08-02,A002
+CQ494,C015,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-27,2026-07-28,A003
+CQ495,C070,Login,Unable to login to account,Low,Resolved,2026-04-17,2026-04-21,A004
+CQ496,C006,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-11,2026-06-16,A003
+CQ497,C073,Refund,Refund not received,High,Pending,2026-08-11,,A001
+CQ498,C045,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-01,2026-01-02,A005
+CQ499,C050,Refund,Refund not received,High,Resolved,2026-02-25,2026-02-28,A005
+CQ500,C031,Refund,Refund not received,High,Resolved,2026-03-24,2026-03-31,A004
+CQ501,C067,Refund,Refund not received,High,Resolved,2026-06-04,2026-06-04,A005
+CQ502,C022,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-23,2026-10-30,A002
+CQ503,C088,Login,Unable to login to account,Medium,Resolved,2026-12-02,2026-12-08,A004
+CQ504,C034,Payment,Payment deducted but order not confirmed,High,Pending,2026-02-05,,A003
+CQ505,C071,Product,Need product information,Medium,Resolved,2026-11-09,2026-11-15,A003
+CQ506,C020,Product,Need product information,Low,Resolved,2026-12-17,2026-12-23,A002
+CQ507,C069,Delivery,Order delivery is delayed,Medium,Pending,2026-10-30,,A003
+CQ508,C061,Product,Need product information,Low,Resolved,2026-06-10,2026-06-17,A001
+CQ509,C088,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-31,2026-06-02,A004
+CQ510,C061,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-07,2026-07-10,A003
+CQ511,C063,Product,Need product information,Medium,Resolved,2026-07-04,2026-07-08,A001
+CQ512,C057,Account,Want to update account details,Medium,Pending,2026-10-16,,A003
+CQ513,C028,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-24,2026-05-25,A004
+CQ514,C091,Login,Unable to login to account,Low,Resolved,2026-11-25,2026-11-27,A005
+CQ515,C026,Refund,Refund not received,High,Resolved,2026-03-30,2026-03-30,A001
+CQ516,C091,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-04,,A002
+CQ517,C016,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-30,2026-05-06,A001
+CQ518,C061,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-17,2026-04-24,A005
+CQ519,C089,Delivery,Order delivery is delayed,Low,Resolved,2026-10-01,2026-10-05,A001
+CQ520,C074,Refund,Refund not received,High,Resolved,2026-06-09,2026-06-09,A002
+CQ521,C053,Product,Need product information,Medium,Resolved,2026-01-11,2026-01-14,A005
+CQ522,C017,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-08,2026-01-08,A002
+CQ523,C040,Delivery,Order delivery is delayed,Medium,Resolved,2026-08-31,2026-09-04,A003
+CQ524,C028,Refund,Refund not received,High,Resolved,2026-06-14,2026-06-19,A004
+CQ525,C001,Refund,Refund not received,High,Resolved,2026-04-01,2026-04-07,A005
+CQ526,C014,Account,Want to update account details,Low,Resolved,2026-03-11,2026-03-15,A004
+CQ527,C034,Payment,Payment deducted but order not confirmed,High,Pending,2026-08-04,,A003
+CQ528,C077,Payment,Payment deducted but order not confirmed,High,Pending,2026-04-03,,A004
+CQ529,C034,Delivery,Order delivery is delayed,Medium,Pending,2026-12-10,,A004
+CQ530,C092,Refund,Refund not received,High,Resolved,2026-12-05,2026-12-08,A002
+CQ531,C022,Delivery,Order delivery is delayed,Low,Resolved,2026-01-14,2026-01-19,A005
+CQ532,C034,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-04,2026-11-11,A005
+CQ533,C029,Login,Unable to login to account,Medium,Resolved,2026-01-09,2026-01-14,A003
+CQ534,C043,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-19,,A003
+CQ535,C061,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-26,,A001
+CQ536,C088,Product,Need product information,Medium,Resolved,2026-04-26,2026-04-29,A004
+CQ537,C026,Delivery,Order delivery is delayed,Low,Resolved,2026-11-26,2026-11-28,A003
+CQ538,C092,Refund,Refund not received,High,Resolved,2026-03-07,2026-03-14,A002
+CQ539,C008,Login,Unable to login to account,Low,Resolved,2026-07-06,2026-07-08,A001
+CQ540,C021,Refund,Refund not received,High,Resolved,2026-09-07,2026-09-09,A004
+CQ541,C052,Login,Unable to login to account,Medium,Resolved,2026-10-18,2026-10-24,A004
+CQ542,C094,Account,Want to update account details,Low,Resolved,2026-12-21,2026-12-21,A003
+CQ543,C001,Account,Want to update account details,Low,Resolved,2026-03-27,2026-03-30,A002
+CQ544,C050,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-30,2026-07-04,A005
+CQ545,C038,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-20,2026-11-20,A004
+CQ546,C063,Delivery,Order delivery is delayed,Low,Resolved,2026-05-15,2026-05-17,A003
+CQ547,C094,Login,Unable to login to account,Medium,Resolved,2026-05-31,2026-05-31,A002
+CQ548,C092,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-12,2026-12-14,A001
+CQ549,C080,Refund,Refund not received,High,Pending,2026-01-30,,A001
+CQ550,C003,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-19,2026-01-20,A001
+CQ551,C033,Delivery,Order delivery is delayed,Low,Resolved,2026-05-10,2026-05-16,A004
+CQ552,C085,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-02,2026-01-02,A001
+CQ553,C014,Delivery,Order delivery is delayed,Low,Resolved,2026-02-08,2026-02-10,A005
+CQ554,C064,Delivery,Order delivery is delayed,Medium,Pending,2026-08-01,,A002
+CQ555,C053,Delivery,Order delivery is delayed,Low,Resolved,2026-03-31,2026-04-03,A003
+CQ556,C089,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-18,,A004
+CQ557,C015,Refund,Refund not received,High,Resolved,2026-12-22,2026-12-22,A005
+CQ558,C013,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-07,2026-11-08,A003
+CQ559,C013,Delivery,Order delivery is delayed,Low,Resolved,2026-07-25,2026-07-29,A002
+CQ560,C015,Product,Need product information,Low,Resolved,2026-06-22,2026-06-27,A001
+CQ561,C022,Product,Need product information,Medium,Resolved,2026-12-19,2026-12-21,A003
+CQ562,C012,Refund,Refund not received,High,Pending,2026-05-13,,A003
+CQ563,C059,Login,Unable to login to account,Medium,Resolved,2026-10-26,2026-11-01,A003
+CQ564,C090,Login,Unable to login to account,Low,Resolved,2026-05-22,2026-05-24,A001
+CQ565,C062,Account,Want to update account details,Medium,Pending,2026-10-31,,A005
+CQ566,C079,Delivery,Order delivery is delayed,Medium,Pending,2026-02-14,,A001
+CQ567,C053,Product,Need product information,Medium,Resolved,2026-04-20,2026-04-27,A004
+CQ568,C087,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-12,2026-08-17,A005
+CQ569,C089,Login,Unable to login to account,Medium,Resolved,2026-01-15,2026-01-20,A005
+CQ570,C085,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-19,2026-01-22,A004
+CQ571,C021,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-13,2026-03-13,A005
+CQ572,C042,Product,Need product information,Low,Pending,2026-09-30,,A002
+CQ573,C071,Refund,Refund not received,High,Resolved,2026-08-03,2026-08-03,A004
+CQ574,C074,Refund,Refund not received,High,Resolved,2026-08-25,2026-08-26,A004
+CQ575,C064,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-12,2026-04-19,A001
+CQ576,C001,Payment,Payment deducted but order not confirmed,,Resolved,2026-05-26,2026-05-26,A001
+CQ577,C059,Login,Unable to login to account,Low,Resolved,2026-04-07,2026-04-10,A003
+CQ578,C043,Refund,Refund not received,High,Pending,2026-11-26,,A005
+CQ579,C015,Login,Unable to login to account,Low,Resolved,2026-01-21,2026-01-26,A001
+CQ580,C082,Login,Unable to login to account,Medium,Pending,2026-12-22,,A003
+CQ581,C022,Delivery,Order delivery is delayed,Low,Resolved,2025-12-29,2025-12-30,A004
+CQ582,C026,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-28,2026-05-29,A002
+CQ583,C025,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-05,2026-06-08,A003
+CQ584,C087,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-25,,A005
+CQ585,C065,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-07,2026-05-14,A002
+CQ586,C056,Account,Want to update account details,Medium,Resolved,2026-03-27,2026-03-27,A005
+CQ587,C023,Refund,Refund not received,High,Resolved,2026-04-07,2026-04-09,A002
+CQ588,C050,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-21,2026-01-26,A004
+CQ589,C038,Account,Want to update account details,Medium,Pending,2026-08-05,,A004
+CQ590,C071,Login,Unable to login to account,Medium,Pending,2026-05-26,,A003
+CQ591,C038,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-12,2026-09-15,A003
+CQ592,C089,Product,Need product information,Medium,Resolved,2025-12-25,2025-12-27,A003
+CQ593,C086,Delivery,Order delivery is delayed,Low,Resolved,2026-03-11,2026-03-18,A004
+CQ594,C004,Delivery,Order delivery is delayed,Low,Resolved,2026-05-21,2026-05-21,A004
+CQ595,C097,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-14,2026-01-14,A002
+CQ596,C038,Account,Want to update account details,Low,Resolved,2026-10-10,2026-10-10,A002
+CQ597,C087,Login,Unable to login to account,Medium,Resolved,2026-06-23,2026-06-30,A005
+CQ598,C007,Product,Need product information,Low,Resolved,2026-08-24,2026-08-28,A004
+CQ599,C007,Refund,Refund not received,High,Pending,2026-01-07,,A001
+CQ600,C082,Login,Unable to login to account,Medium,Pending,2026-02-09,,A003
+CQ601,C088,Login,Unable to login to account,Medium,Resolved,2026-09-15,2026-09-19,A001
+CQ602,C055,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-26,2026-09-27,A003
+CQ603,C060,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-02,2026-10-06,A002
+CQ604,C081,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-11,,A005
+CQ605,C091,Product,Need product information,Low,Resolved,2026-04-16,2026-04-21,A003
+CQ606,C021,Delivery,Order delivery is delayed,Medium,Pending,2026-04-01,,A004
+CQ607,C028,Delivery,Order delivery is delayed,Low,Resolved,2026-11-06,2026-11-11,A003
+CQ608,C080,Refund,Refund not received,High,Pending,2026-07-26,,A005
+CQ609,C045,Refund,Refund not received,High,Resolved,2026-03-11,2026-03-11,A004
+CQ610,C088,Payment,Payment deducted but order not confirmed,High,Pending,2026-01-29,,A003
+CQ611,C093,Refund,Refund not received,High,Resolved,2026-10-26,2026-11-01,A003
+CQ612,C066,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-03,2026-04-08,A004
+CQ613,C011,Refund,Refund not received,High,Resolved,2026-07-25,2026-07-28,A001
+CQ614,C027,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-23,2026-03-23,A002
+CQ615,C090,Product,Need product information,Low,Resolved,2026-10-31,2026-11-03,A004
+CQ616,C092,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-06,2026-01-08,A003
+CQ617,C033,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-16,2026-11-16,A005
+CQ618,C058,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-29,2026-09-02,A004
+CQ619,C069,Refund,Refund not received,High,Resolved,2026-12-15,2026-12-21,A001
+CQ620,C010,Delivery,Order delivery is delayed,Medium,Resolved,2026-02-27,2026-02-27,A003
+CQ621,C037,Product,Need product information,Medium,Resolved,2026-07-28,2026-08-01,A004
+CQ622,C069,Refund,Refund not received,High,Resolved,2026-01-19,2026-01-19,A002
+CQ623,C019,Payment,Payment deducted but order not confirmed,High,Pending,2026-06-06,,A003
+CQ624,C001,Delivery,Order delivery is delayed,Low,Resolved,2026-12-18,2026-12-20,A005
+CQ625,C093,Delivery,Order delivery is delayed,Medium,Resolved,2026-07-20,2026-07-23,A003
+CQ626,C029,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-27,2026-01-29,A005
+CQ627,C073,Login,Unable to login to account,Medium,Resolved,2026-10-26,2026-10-28,A001
+CQ628,C009,Product,Need product information,Low,Resolved,2026-01-27,2026-01-28,A003
+CQ629,C046,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-01,,A002
+CQ630,C025,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-02,2026-11-06,A003
+CQ631,C020,Refund,Refund not received,High,Resolved,2026-07-08,2026-07-12,A005
+CQ632,C032,Delivery,Order delivery is delayed,Low,Resolved,2026-05-18,2026-05-20,A002
+CQ633,C094,Delivery,Order delivery is delayed,Low,Resolved,2026-08-04,2026-08-09,A003
+CQ634,C063,Product,Need product information,Low,Pending,2026-05-09,,A005
+CQ635,C018,Payment,Payment deducted but order not confirmed,High,Pending,2026-01-27,,A005
+CQ636,C003,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-06,2026-02-07,A005
+CQ637,C071,Delivery,Order delivery is delayed,Low,Pending,2026-02-24,,A003
+CQ638,C029,Delivery,Order delivery is delayed,Low,Resolved,2026-01-23,2026-01-25,A005
+CQ639,C012,Delivery,Order delivery is delayed,Low,Resolved,2026-10-16,2026-10-23,A004
+CQ640,C079,Refund,Refund not received,,Pending,2026-12-18,,A002
+CQ641,C073,Login,Unable to login to account,Medium,Resolved,2026-05-09,2026-05-11,A002
+CQ642,C063,Delivery,Order delivery is delayed,Low,Resolved,2026-06-23,2026-06-23,A002
+CQ643,C027,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-17,2026-06-20,A005
+CQ644,C006,Product,Need product information,Low,Pending,2026-06-08,,A001
+CQ645,C034,Account,Want to update account details,Low,Pending,2026-11-01,,A005
+CQ646,C084,Delivery,Order delivery is delayed,,Resolved,2026-06-14,2026-06-20,A001
+CQ647,C045,Delivery,Order delivery is delayed,Low,Resolved,2026-08-31,2026-09-06,A004
+CQ648,C030,Login,Unable to login to account,Medium,Resolved,2026-04-11,2026-04-13,A001
+CQ649,C047,Delivery,Order delivery is delayed,Low,Resolved,2026-09-06,2026-09-08,A005
+CQ650,C043,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-19,2026-01-22,A001
+CQ651,C021,Refund,Refund not received,High,Resolved,2026-04-22,2026-04-29,A004
+CQ652,C021,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-01,2026-12-03,A002
+CQ653,C034,Delivery,Order delivery is delayed,Medium,Resolved,2026-03-05,2026-03-07,A002
+CQ654,C094,Delivery,Order delivery is delayed,Low,Pending,2026-02-20,,A003
+CQ655,C022,Account,Want to update account details,Medium,Pending,2026-05-08,,A002
+CQ656,C066,Login,Unable to login to account,Medium,Resolved,2026-02-28,2026-03-02,A003
+CQ657,C077,Payment,Payment deducted but order not confirmed,High,Pending,2026-01-06,,A005
+CQ658,C003,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-13,2026-06-19,A002
+CQ659,C079,Delivery,Order delivery is delayed,Low,Resolved,2026-10-08,2026-10-09,A005
+CQ660,C085,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-26,2026-03-27,A002
+CQ661,C048,Product,Need product information,Medium,Resolved,2026-01-10,2026-01-16,A001
+CQ662,C049,Delivery,Order delivery is delayed,Low,Pending,2026-08-28,,A003
+CQ663,C099,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-20,2026-05-22,A002
+CQ664,C001,Product,Need product information,Medium,Resolved,2026-07-31,2026-08-06,A001
+CQ665,C027,Delivery,Order delivery is delayed,Medium,Resolved,2026-04-01,2026-04-01,A003
+CQ666,C075,Refund,Refund not received,High,Resolved,2026-10-30,2026-11-01,A003
+CQ667,C079,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-24,2026-03-30,A003
+CQ668,C072,Account,Want to update account details,Low,Resolved,2026-09-10,2026-09-16,A004
+CQ669,C040,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-12,2026-03-19,A005
+CQ670,C085,Refund,Refund not received,High,Resolved,2025-12-27,2026-01-02,A001
+CQ671,C066,Login,Unable to login to account,Low,Resolved,2025-12-30,2026-01-01,A004
+CQ672,C001,Login,Unable to login to account,Medium,Pending,2026-10-02,,A001
+CQ673,C034,Login,Unable to login to account,Low,Resolved,2026-02-19,2026-02-25,A002
+CQ674,C052,Refund,Refund not received,,Resolved,2026-02-15,2026-02-15,A005
+CQ675,C023,Delivery,Order delivery is delayed,Low,Pending,2025-12-24,,A004
+CQ676,C077,Refund,Refund not received,High,Resolved,2026-09-11,2026-09-15,A005
+CQ677,C047,Delivery,Order delivery is delayed,Medium,Resolved,2026-02-12,2026-02-14,A002
+CQ678,C046,Delivery,Order delivery is delayed,Medium,Pending,2026-11-09,,A004
+CQ679,C009,Refund,Refund not received,High,Resolved,2026-09-12,2026-09-12,A001
+CQ680,C025,Delivery,Order delivery is delayed,Low,Resolved,2026-06-29,2026-07-03,A004
+CQ681,C014,Product,Need product information,Medium,Resolved,2026-08-12,2026-08-14,A005
+CQ682,C066,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-26,,A003
+CQ683,C073,Product,Need product information,Low,Pending,2026-01-02,,A004
+CQ684,C004,Login,Unable to login to account,Low,Pending,2026-05-03,,A004
+CQ685,C029,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-19,2026-11-25,A002
+CQ686,C034,Login,Unable to login to account,Low,Resolved,2026-06-26,2026-06-26,A002
+CQ687,C023,Refund,Refund not received,High,Resolved,2026-06-02,2026-06-07,A004
+CQ688,C096,Refund,Refund not received,High,Resolved,2026-09-03,2026-09-07,A002
+CQ689,C034,Refund,Refund not received,High,Resolved,2026-09-12,2026-09-15,A002
+CQ690,C014,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-18,2026-08-23,A001
+CQ691,C070,Product,Need product information,Low,Pending,2026-02-12,,A001
+CQ692,C074,Product,Need product information,Low,Resolved,2026-02-09,2026-02-14,A003
+CQ693,C097,Refund,Refund not received,High,Resolved,2026-04-06,2026-04-10,A005
+CQ694,C070,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-29,2026-04-04,A001
+CQ695,C016,Delivery,Order delivery is delayed,Low,Resolved,2026-01-06,2026-01-08,A005
+CQ696,C027,Refund,Refund not received,High,Resolved,2026-01-05,2026-01-05,A004
+CQ697,C034,Delivery,Order delivery is delayed,Low,Resolved,2026-06-21,2026-06-25,A002
+CQ698,C064,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-13,2026-02-18,A004
+CQ699,C052,Payment,Payment deducted but order not confirmed,High,Resolved,2025-12-30,2026-01-04,A003
+CQ700,C088,Refund,Refund not received,High,Pending,2026-03-06,,A002
+CQ701,C026,Login,Unable to login to account,Low,Pending,2026-08-25,,A002
+CQ702,C064,Login,Unable to login to account,Medium,Resolved,2026-04-25,2026-04-25,A002
+CQ703,C073,Account,Want to update account details,Low,Resolved,2026-04-18,2026-04-22,A001
+CQ704,C033,Refund,Refund not received,High,Resolved,2026-01-04,2026-01-06,A004
+CQ705,C047,Login,Unable to login to account,Medium,Resolved,2026-05-07,2026-05-12,A005
+CQ706,C045,Delivery,Order delivery is delayed,Low,Resolved,2026-06-30,2026-06-30,A005
+CQ707,C037,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-04,,A003
+CQ708,C058,Refund,Refund not received,High,Pending,2026-04-06,,A001
+CQ709,C019,Refund,Refund not received,High,Resolved,2026-07-30,2026-08-06,A002
+CQ710,C010,Delivery,Order delivery is delayed,Low,Pending,2026-05-22,,A001
+CQ711,C038,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-29,2026-09-03,A003
+CQ712,C047,Delivery,Order delivery is delayed,Low,Pending,2026-08-07,,A005
+CQ713,C003,Delivery,Order delivery is delayed,Low,Resolved,2026-05-26,2026-05-28,A002
+CQ714,C051,Delivery,Order delivery is delayed,Low,Resolved,2025-12-30,2025-12-31,A001
+CQ715,C051,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-25,2026-04-25,A005
+CQ716,C011,Login,Unable to login to account,Medium,Resolved,2026-10-31,2026-11-04,A004
+CQ717,C017,Refund,Refund not received,High,Resolved,2026-08-19,2026-08-23,A002
+CQ718,C042,Delivery,Order delivery is delayed,Medium,Resolved,2026-12-09,2026-12-09,A004
+CQ719,C018,Refund,Refund not received,High,Resolved,2026-03-22,2026-03-26,A005
+CQ720,C082,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-21,2026-02-28,A005
+CQ721,C062,Refund,Refund not received,High,Pending,2026-01-30,,A005
+CQ722,C053,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-08,2026-11-15,A003
+CQ723,C098,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-18,2026-12-18,A002
+CQ724,C063,Refund,Refund not received,High,Resolved,2026-04-27,2026-04-27,A004
+CQ725,C001,Refund,Refund not received,High,Resolved,2026-05-17,2026-05-21,A005
+CQ726,C021,Refund,Refund not received,High,Resolved,2026-05-27,2026-06-02,A004
+CQ727,C031,Login,Unable to login to account,Medium,Resolved,2026-08-11,2026-08-12,A005
+CQ728,C009,Login,Unable to login to account,Low,Resolved,2026-07-31,2026-08-04,A002
+CQ729,C035,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-28,2026-11-04,A005
+CQ730,C069,Refund,Refund not received,High,Resolved,2026-07-12,2026-07-12,A001
+CQ731,C092,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-01,2026-11-05,A004
+CQ732,C028,Delivery,Order delivery is delayed,Medium,Resolved,2026-11-07,2026-11-09,A003
+CQ733,C005,Refund,Refund not received,High,Resolved,2026-04-12,2026-04-17,A003
+CQ734,C051,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-10,2026-10-10,A001
+CQ735,C002,Delivery,Order delivery is delayed,Medium,Pending,2026-09-16,,A001
+CQ736,C005,Account,Want to update account details,Medium,Resolved,2026-06-09,2026-06-16,A002
+CQ737,C088,Refund,Refund not received,High,Resolved,2026-11-05,2026-11-08,A003
+CQ738,C071,Account,Want to update account details,Medium,Resolved,2026-02-04,2026-02-04,A005
+CQ739,C007,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-21,2026-04-25,A002
+CQ740,C022,Account,Want to update account details,Medium,Resolved,2026-02-02,2026-02-08,A003
+CQ741,C075,Delivery,Order delivery is delayed,Low,Pending,2026-08-21,,A004
+CQ742,C064,Delivery,Order delivery is delayed,Medium,Resolved,2026-06-16,2026-06-17,A001
+CQ743,C083,Delivery,Order delivery is delayed,Low,Resolved,2026-02-06,2026-02-06,A002
+CQ744,C072,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-20,2026-10-27,A003
+CQ745,C046,Login,Unable to login to account,Low,Resolved,2026-09-16,2026-09-16,A002
+CQ746,C072,Payment,Payment deducted but order not confirmed,High,Resolved,2026-12-03,2026-12-10,A003
+CQ747,C042,Delivery,Order delivery is delayed,Low,Resolved,2026-09-17,2026-09-19,A004
+CQ748,C020,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-20,2026-02-22,A004
+CQ749,C100,Refund,Refund not received,High,Resolved,2026-08-11,2026-08-16,A005
+CQ750,C047,Refund,Refund not received,High,Resolved,2026-09-20,2026-09-20,A005
+CQ751,C088,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-21,2026-11-27,A004
+CQ752,C083,Login,Unable to login to account,Medium,Resolved,2026-02-13,2026-02-17,A003
+CQ753,C017,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-31,2026-04-01,A002
+CQ754,C005,Product,Need product information,Medium,Resolved,2026-10-30,2026-11-06,A005
+CQ755,C090,Delivery,Order delivery is delayed,Low,Resolved,2026-01-21,2026-01-28,A005
+CQ756,C010,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-19,2026-06-22,A001
+CQ757,C011,Account,Want to update account details,Medium,Pending,2026-01-22,,A004
+CQ758,C091,Login,Unable to login to account,Medium,Pending,2026-06-22,,A001
+CQ759,C039,Login,Unable to login to account,Low,Resolved,2026-03-28,2026-03-28,A001
+CQ760,C025,Account,Want to update account details,Medium,Resolved,2026-11-02,2026-11-05,A002
+CQ761,C072,Delivery,Order delivery is delayed,Medium,Resolved,2026-03-07,2026-03-09,A004
+CQ762,C055,Login,Unable to login to account,Low,Resolved,2026-01-12,2026-01-19,A001
+CQ763,C085,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-22,2026-09-28,A002
+CQ764,C042,Delivery,Order delivery is delayed,Low,Resolved,2026-06-26,2026-07-01,A003
+CQ765,C042,Refund,Refund not received,High,Pending,2026-02-02,,A005
+CQ766,C071,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-19,2026-03-22,A003
+CQ767,C001,Refund,Refund not received,High,Pending,2026-05-06,,A001
+CQ768,C039,Account,Want to update account details,Medium,Pending,2026-04-02,,A001
+CQ769,C003,Refund,Refund not received,High,Pending,2026-09-01,,A003
+CQ770,C020,Product,Need product information,Medium,Resolved,2026-11-05,2026-11-05,A002
+CQ771,C039,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-28,2026-03-03,A001
+CQ772,C023,Delivery,Order delivery is delayed,Medium,Pending,2026-11-14,,A004
+CQ773,C074,Login,Unable to login to account,Medium,Resolved,2026-02-22,2026-02-26,A004
+CQ774,C056,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-25,2026-11-30,A004
+CQ775,C081,Account,Want to update account details,Medium,Resolved,2026-08-29,2026-08-29,A004
+CQ776,C073,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-30,2026-03-30,A002
+CQ777,C087,Refund,Refund not received,High,Resolved,2025-12-31,2026-01-03,A004
+CQ778,C051,Account,Want to update account details,Medium,Resolved,2026-09-01,2026-09-07,A002
+CQ779,C007,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-11,2026-11-18,A005
+CQ780,C100,Refund,Refund not received,High,Resolved,2026-11-10,2026-11-16,A002
+CQ781,C084,Login,Unable to login to account,Low,Resolved,2026-03-12,2026-03-15,A005
+CQ782,C035,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-11,2026-02-14,A004
+CQ783,C053,Refund,Refund not received,High,Resolved,2026-03-04,2026-03-05,A004
+CQ784,C084,Refund,Refund not received,High,Resolved,2026-09-17,2026-09-22,A001
+CQ785,C057,Login,Unable to login to account,Medium,Resolved,2026-06-27,2026-07-04,A001
+CQ786,C094,Product,Need product information,Medium,Resolved,2026-09-12,2026-09-17,A001
+CQ787,C019,Payment,Payment deducted but order not confirmed,High,Pending,2026-11-26,,A003
+CQ788,C061,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-02,2026-01-03,A001
+CQ789,C067,Refund,Refund not received,High,Resolved,2026-03-23,2026-03-26,A003
+CQ790,C085,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-02,2026-01-02,A005
+CQ791,C090,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-27,2026-09-27,A005
+CQ792,C085,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-29,2026-04-29,A003
+CQ793,C084,Delivery,Order delivery is delayed,Low,Resolved,2026-10-29,2026-10-29,A004
+CQ794,C063,Payment,Payment deducted but order not confirmed,High,Pending,2026-06-12,,A005
+CQ795,C092,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-13,2026-09-20,A001
+CQ796,C051,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-27,2026-03-31,A002
+CQ797,C039,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-07,2026-01-12,A002
+CQ798,C004,Account,Want to update account details,Low,Pending,2026-11-22,,A005
+CQ799,C085,Account,Want to update account details,Medium,Pending,2026-10-07,,A002
+CQ800,C074,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-11,2026-06-14,A002
+CQ801,C017,Refund,Refund not received,High,Resolved,2026-07-17,2026-07-22,A002
+CQ802,C068,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-14,2026-10-18,A002
+CQ803,C072,Refund,Refund not received,High,Resolved,2026-10-10,2026-10-12,A005
+CQ804,C019,Account,Want to update account details,Medium,Pending,2026-09-20,,A001
+CQ805,C082,Login,Unable to login to account,Low,Resolved,2026-05-27,2026-05-31,A003
+CQ806,C004,Payment,Payment deducted but order not confirmed,High,Resolved,2026-09-18,2026-09-19,A005
+CQ807,C004,Delivery,Order delivery is delayed,Medium,Resolved,2026-02-21,2026-02-24,A003
+CQ808,C078,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-23,2026-04-25,A004
+CQ809,C018,Delivery,Order delivery is delayed,Low,Resolved,2026-09-20,2026-09-26,A002
+CQ810,C002,Payment,Payment deducted but order not confirmed,High,Pending,2026-12-07,,A003
+CQ811,C009,Account,Want to update account details,Medium,Pending,2026-01-14,,A002
+CQ812,C059,Product,Need product information,Low,Resolved,2026-02-11,2026-02-18,A002
+CQ813,C051,Refund,Refund not received,High,Resolved,2026-12-02,2026-12-08,A005
+CQ814,C006,Account,Want to update account details,Medium,Resolved,2026-04-01,2026-04-02,A002
+CQ815,C081,Delivery,Order delivery is delayed,Low,Resolved,2026-12-03,2026-12-09,A001
+CQ816,C100,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-12,,A003
+CQ817,C007,Refund,Refund not received,High,Resolved,2026-05-21,2026-05-25,A005
+CQ818,C065,Product,Need product information,Low,Resolved,2026-01-27,2026-02-03,A001
+CQ819,C042,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-27,2026-03-01,A004
+CQ820,C012,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-05,,A003
+CQ821,C016,Refund,Refund not received,High,Resolved,2026-01-25,2026-01-27,A001
+CQ822,C091,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-07,2026-05-12,A004
+CQ823,C022,Delivery,Order delivery is delayed,Medium,Resolved,2026-06-13,2026-06-19,A003
+CQ824,C092,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-01,2026-10-03,A001
+CQ825,C024,Refund,Refund not received,High,Resolved,2026-07-18,2026-07-25,A001
+CQ826,C064,Product,Need product information,Medium,Pending,2026-12-22,,A004
+CQ827,C076,Delivery,Order delivery is delayed,Medium,Resolved,2026-02-15,2026-02-22,A004
+CQ828,C001,Refund,Refund not received,High,Resolved,2026-05-11,2026-05-12,A002
+CQ829,C019,Product,Need product information,Low,Resolved,2026-02-09,2026-02-12,A001
+CQ830,C078,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-10,2026-10-10,A003
+CQ831,C023,Refund,Refund not received,High,Resolved,2026-11-09,2026-11-09,A002
+CQ832,C012,Delivery,Order delivery is delayed,Medium,Pending,2026-05-04,,A003
+CQ833,C071,Refund,Refund not received,High,Pending,2026-06-12,,A001
+CQ834,C036,Refund,Refund not received,High,Resolved,2026-10-16,2026-10-17,A003
+CQ835,C014,Delivery,Order delivery is delayed,Medium,Resolved,2026-01-01,2026-01-04,A005
+CQ836,C041,Delivery,Order delivery is delayed,Medium,Resolved,2026-04-20,2026-04-24,A003
+CQ837,C081,Delivery,Order delivery is delayed,Low,Resolved,2026-10-18,2026-10-25,A004
+CQ838,C025,Refund,Refund not received,High,Resolved,2026-09-22,2026-09-25,A001
+CQ839,C027,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-29,2026-04-30,A005
+CQ840,C082,Account,Want to update account details,Low,Resolved,2026-11-30,2026-12-05,A002
+CQ841,C009,Payment,Payment deducted but order not confirmed,,Resolved,2026-09-11,2026-09-15,A003
+CQ842,C015,Refund,Refund not received,High,Pending,2026-03-17,,A003
+CQ843,C025,Refund,Refund not received,High,Pending,2026-03-07,,A003
+CQ844,C062,Login,Unable to login to account,Low,Resolved,2026-04-25,2026-04-25,A002
+CQ845,C008,Delivery,Order delivery is delayed,Low,Pending,2026-05-01,,A005
+CQ846,C003,Refund,Refund not received,High,Resolved,2026-01-10,2026-01-15,A002
+CQ847,C036,Delivery,Order delivery is delayed,Low,Pending,2026-06-25,,A001
+CQ848,C050,Refund,Refund not received,High,Resolved,2026-06-14,2026-06-16,A002
+CQ849,C035,Delivery,Order delivery is delayed,Low,Resolved,2025-12-27,2026-01-01,A004
+CQ850,C039,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-24,2026-08-29,A002
+CQ851,C100,Delivery,Order delivery is delayed,Medium,Pending,2026-10-27,,A002
+CQ852,C065,Product,Need product information,Low,Pending,2026-04-08,,A002
+CQ853,C019,Payment,Payment deducted but order not confirmed,High,Pending,2026-04-20,,A001
+CQ854,C092,Login,Unable to login to account,Medium,Resolved,2026-09-09,2026-09-09,A005
+CQ855,C077,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-17,2026-07-17,A001
+CQ856,C085,Refund,Refund not received,High,Resolved,2026-11-30,2026-12-01,A003
+CQ857,C025,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-17,2026-07-20,A003
+CQ858,C035,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-13,2026-07-20,A002
+CQ859,C072,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-26,,A005
+CQ860,C035,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-21,2026-03-26,A002
+CQ861,C040,Account,Want to update account details,Low,Resolved,2026-03-05,2026-03-08,A005
+CQ862,C087,Product,Need product information,Low,Resolved,2026-11-28,2026-11-30,A001
+CQ863,C023,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-26,2026-11-27,A005
+CQ864,C026,Product,Need product information,Low,Resolved,2026-02-11,2026-02-16,A005
+CQ865,C090,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-29,2026-05-01,A004
+CQ866,C029,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-18,2026-07-25,A002
+CQ867,C086,Product,Need product information,Low,Resolved,2026-06-20,2026-06-26,A003
+CQ868,C061,Login,Unable to login to account,Low,Resolved,2026-05-05,2026-05-12,A001
+CQ869,C045,Refund,Refund not received,High,Resolved,2026-05-01,2026-05-03,A005
+CQ870,C084,Delivery,Order delivery is delayed,Medium,Resolved,2026-05-30,2026-05-31,A001
+CQ871,C032,Login,Unable to login to account,Low,Resolved,2026-06-01,2026-06-07,A005
+CQ872,C027,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-21,2026-04-27,A005
+CQ873,C031,Refund,Refund not received,High,Resolved,2026-05-15,2026-05-20,A002
+CQ874,C077,Delivery,Order delivery is delayed,Medium,Resolved,2025-12-24,2025-12-31,A004
+CQ875,C052,Refund,Refund not received,High,Resolved,2026-11-04,2026-11-11,A001
+CQ876,C008,Delivery,Order delivery is delayed,Low,Resolved,2026-07-09,2026-07-16,A001
+CQ877,C085,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-13,,A002
+CQ878,C058,Refund,Refund not received,High,Resolved,2026-07-27,2026-08-02,A002
+CQ879,C087,Payment,Payment deducted but order not confirmed,High,Resolved,2026-07-14,2026-07-18,A003
+CQ880,C079,Product,Need product information,Low,Resolved,2026-06-30,2026-07-01,A005
+CQ881,C071,Refund,Refund not received,High,Resolved,2026-10-19,2026-10-23,A001
+CQ882,C037,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-12,2026-03-17,A001
+CQ883,C092,Payment,Payment deducted but order not confirmed,High,Resolved,2025-12-29,2026-01-04,A004
+CQ884,C061,Refund,Refund not received,High,Resolved,2026-05-15,2026-05-18,A002
+CQ885,C020,Payment,Payment deducted but order not confirmed,High,Pending,2026-06-10,,A003
+CQ886,C003,Account,Want to update account details,Medium,Resolved,2026-10-16,2026-10-16,A002
+CQ887,C018,Delivery,Order delivery is delayed,Low,Pending,2026-01-21,,A001
+CQ888,C090,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-25,,A005
+CQ889,C058,Account,Want to update account details,Medium,Resolved,2026-05-05,2026-05-11,A004
+CQ890,C074,Refund,Refund not received,High,Resolved,2026-09-19,2026-09-25,A004
+CQ891,C070,Product,Need product information,Medium,Resolved,2025-12-24,2025-12-28,A005
+CQ892,C015,Refund,Refund not received,High,Resolved,2026-12-04,2026-12-11,A005
+CQ893,C094,Refund,Refund not received,High,Resolved,2026-01-04,2026-01-05,A005
+CQ894,C079,Account,Want to update account details,Low,Resolved,2026-04-29,2026-04-30,A001
+CQ895,C070,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-04,2026-02-05,A005
+CQ896,C002,Refund,Refund not received,High,Resolved,2026-11-26,2026-12-01,A004
+CQ897,C038,Refund,Refund not received,High,Resolved,2026-04-27,2026-05-02,A003
+CQ898,C073,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-02,2026-01-06,A003
+CQ899,C085,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-25,2026-04-27,A003
+CQ900,C065,Login,Unable to login to account,Medium,Resolved,2026-07-30,2026-08-06,A001
+CQ901,C036,Product,Need product information,Low,Resolved,2026-08-16,2026-08-18,A003
+CQ902,C095,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-27,,A002
+CQ903,C031,Delivery,Order delivery is delayed,Low,Pending,2026-09-25,,A004
+CQ904,C011,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-28,2026-03-28,A002
+CQ905,C031,Delivery,Order delivery is delayed,Medium,Pending,2026-04-14,,A004
+CQ906,C034,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-07,2026-09-12,A001
+CQ907,C061,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-30,2026-05-06,A005
+CQ908,C019,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-08,2026-01-14,A005
+CQ909,C041,Product,Need product information,Medium,Resolved,2026-07-29,2026-08-05,A005
+CQ910,C056,Delivery,Order delivery is delayed,Medium,Pending,2026-11-04,,A005
+CQ911,C013,Product,Need product information,Low,Resolved,2026-07-05,2026-07-09,A003
+CQ912,C076,Delivery,Order delivery is delayed,Low,Resolved,2026-05-01,2026-05-04,A002
+CQ913,C009,Delivery,Order delivery is delayed,Medium,Resolved,2026-07-16,2026-07-16,A001
+CQ914,C045,Refund,Refund not received,High,Resolved,2026-03-30,2026-03-31,A002
+CQ915,C012,Delivery,Order delivery is delayed,Low,Resolved,2026-09-16,2026-09-16,A001
+CQ916,C016,Account,Want to update account details,Medium,Resolved,2026-02-20,2026-02-21,A001
+CQ917,C090,Product,Need product information,Medium,Pending,2026-06-14,,A002
+CQ918,C036,Payment,Payment deducted but order not confirmed,High,Resolved,2026-04-28,2026-04-29,A004
+CQ919,C036,Delivery,Order delivery is delayed,Low,Pending,2026-08-14,,A001
+CQ920,C034,Refund,Refund not received,High,Resolved,2026-07-06,2026-07-06,A002
+CQ921,C023,Refund,Refund not received,High,Resolved,2026-04-16,2026-04-19,A004
+CQ922,C083,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-22,2026-03-28,A001
+CQ923,C074,Product,Need product information,Low,Resolved,2026-11-01,2026-11-01,A003
+CQ924,C001,Login,Unable to login to account,Medium,Resolved,2026-04-13,2026-04-15,A001
+CQ925,C074,Delivery,Order delivery is delayed,Low,Pending,2026-10-07,,A001
+CQ926,C094,Delivery,Order delivery is delayed,Low,Resolved,2026-04-23,2026-04-29,A001
+CQ927,C069,Delivery,Order delivery is delayed,Medium,Resolved,2026-06-10,2026-06-17,A003
+CQ928,C083,Refund,Refund not received,High,Resolved,2026-07-21,2026-07-27,A001
+CQ929,C098,Refund,Refund not received,High,Pending,2026-07-02,,A003
+CQ930,C085,Delivery,Order delivery is delayed,Medium,Pending,2026-03-15,,A002
+CQ931,C046,Refund,Refund not received,,Resolved,2026-06-07,2026-06-08,A004
+CQ932,C018,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-03,2026-02-10,A001
+CQ933,C009,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-23,2026-02-26,A005
+CQ934,C003,Delivery,Order delivery is delayed,Low,Pending,2026-03-25,,A001
+CQ935,C028,Refund,Refund not received,High,Resolved,2026-07-04,2026-07-04,A005
+CQ936,C030,Refund,Refund not received,High,Resolved,2026-01-10,2026-01-12,A001
+CQ937,C061,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-12,2026-10-19,A005
+CQ938,C081,Payment,Payment deducted but order not confirmed,High,Resolved,2025-12-29,2025-12-31,A001
+CQ939,C009,Product,Need product information,Medium,Pending,2026-05-04,,A001
+CQ940,C026,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-22,2026-02-25,A004
+CQ941,C088,Refund,Refund not received,High,Resolved,2026-01-10,2026-01-16,A005
+CQ942,C043,Delivery,Order delivery is delayed,Low,Resolved,2026-09-05,2026-09-05,A001
+CQ943,C048,Payment,Payment deducted but order not confirmed,High,Resolved,2026-10-12,2026-10-18,A005
+CQ944,C081,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-21,2026-08-21,A005
+CQ945,C011,Refund,Refund not received,High,Pending,2026-10-04,,A001
+CQ946,C099,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-08,2026-11-12,A004
+CQ947,C053,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-11,2026-10-15,A002
+CQ948,C079,Account,Want to update account details,Medium,Resolved,2026-02-21,2026-02-23,A001
+CQ949,C031,Delivery,Order delivery is delayed,Low,Resolved,2026-06-28,2026-07-04,A002
+CQ950,C098,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-27,2026-03-28,A005
+CQ951,C025,Delivery,Order delivery is delayed,Low,Resolved,2026-02-06,2026-02-09,A001
+CQ952,C006,Login,Unable to login to account,Low,Resolved,2026-04-13,2026-04-15,A001
+CQ953,C079,Delivery,Order delivery is delayed,Low,Resolved,2026-09-07,2026-09-13,A004
+CQ954,C004,Payment,Payment deducted but order not confirmed,High,Resolved,2026-11-27,2026-11-29,A004
+CQ955,C042,Delivery,Order delivery is delayed,Medium,Resolved,2026-08-25,2026-09-01,A004
+CQ956,C015,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-11,2026-01-16,A003
+CQ957,C049,Payment,Payment deducted but order not confirmed,High,Pending,2026-08-24,,A002
+CQ958,C056,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-27,2026-03-06,A002
+CQ959,C048,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-14,2026-02-21,A002
+CQ960,C026,Refund,Refund not received,High,Pending,2026-09-15,,A003
+CQ961,C015,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-03,2026-01-03,A004
+CQ962,C038,Refund,Refund not received,High,Resolved,2026-09-27,2026-10-02,A005
+CQ963,C071,Payment,Payment deducted but order not confirmed,High,Resolved,2026-01-31,2026-02-02,A002
+CQ964,C028,Payment,Payment deducted but order not confirmed,High,Pending,2026-03-31,,A005
+CQ965,C055,Refund,Refund not received,High,Resolved,2026-05-01,2026-05-05,A002
+CQ966,C076,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-15,,A002
+CQ967,C061,Product,Need product information,Medium,Resolved,2026-05-24,2026-05-24,A005
+CQ968,C090,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-27,2026-04-02,A001
+CQ969,C002,Refund,Refund not received,High,Resolved,2026-08-22,2026-08-23,A004
+CQ970,C012,Account,Want to update account details,Medium,Resolved,2026-06-23,2026-06-27,A001
+CQ971,C074,Refund,Refund not received,High,Resolved,2026-07-20,2026-07-22,A005
+CQ972,C091,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-05,,A004
+CQ973,C001,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-17,2026-06-24,A001
+CQ974,C038,Refund,Refund not received,High,Resolved,2026-01-04,2026-01-09,A004
+CQ975,C043,Login,Unable to login to account,,Resolved,2026-01-07,2026-01-08,A001
+CQ976,C060,Delivery,Order delivery is delayed,Low,Resolved,2026-11-27,2026-11-28,A005
+CQ977,C091,Payment,Payment deducted but order not confirmed,High,Resolved,2026-06-19,2026-06-21,A001
+CQ978,C015,Delivery,Order delivery is delayed,Medium,Resolved,2026-10-14,2026-10-19,A004
+CQ979,C035,Delivery,Order delivery is delayed,Medium,Resolved,2026-08-30,2026-09-04,A005
+CQ980,C058,Delivery,Order delivery is delayed,Low,Resolved,2026-11-26,2026-11-27,A004
+CQ981,C048,Delivery,Order delivery is delayed,Medium,Resolved,2026-04-27,2026-05-01,A001
+CQ982,C023,Payment,Payment deducted but order not confirmed,High,Resolved,2026-05-03,2026-05-04,A003
+CQ983,C090,Account,Want to update account details,Medium,Resolved,2026-10-29,2026-10-31,A002
+CQ984,C088,Refund,Refund not received,High,Resolved,2026-09-10,2026-09-10,A005
+CQ985,C083,Account,Want to update account details,Low,Resolved,2026-06-29,2026-07-05,A001
+CQ986,C030,Refund,Refund not received,High,Pending,2026-11-21,,A005
+CQ987,C042,Delivery,Order delivery is delayed,Low,Resolved,2026-03-02,2026-03-07,A004
+CQ988,C040,Delivery,Order delivery is delayed,Low,Resolved,2026-05-03,2026-05-07,A002
+CQ989,C099,Login,Unable to login to account,Medium,Pending,2026-04-20,,A001
+CQ990,C080,Payment,Payment deducted but order not confirmed,High,Pending,2026-07-31,,A002
+CQ991,C089,Delivery,Order delivery is delayed,Low,Pending,2026-09-21,,A002
+CQ992,C074,Payment,Payment deducted but order not confirmed,High,Pending,2026-10-25,,A002
+CQ993,C091,Refund,Refund not received,High,Resolved,2026-06-17,2026-06-19,A001
+CQ994,C021,Delivery,Order delivery is delayed,Low,Resolved,2026-10-09,2026-10-14,A005
+CQ995,C099,Refund,Refund not received,High,Pending,2026-12-11,,A002
+CQ996,C070,Account,Want to update account details,Low,Pending,2026-10-05,,A005
+CQ997,C038,Refund,Refund not received,High,Resolved,2025-12-27,2025-12-31,A005
+CQ998,C006,Delivery,Order delivery is delayed,,Resolved,2026-07-03,2026-07-04,A002
+CQ999,C029,Delivery,Order delivery is delayed,Medium,Resolved,2026-07-19,2026-07-19,A004
+CQ1000,C025,Refund,Refund not received,High,Resolved,2026-07-09,2026-07-09,A005
+CQ508,C061,Product,Need product information,Low,Resolved,2026-06-10,2026-06-17,A001
+CQ819,C042,Payment,Payment deducted but order not confirmed,High,Resolved,2026-02-27,2026-03-01,A004
+CQ453,C034,Account,Want to update account details,Low,Resolved,2026-04-05,2026-04-05,A002
+CQ369,C015,Refund,Refund not received,High,Pending,2026-07-23,,A001
+CQ243,C058,Payment,Payment deducted but order not confirmed,High,Resolved,2026-08-22,2026-08-29,A002
+CQ930,C085,Delivery,Order delivery is delayed,Medium,Pending,2026-03-15,,A002
+CQ263,C062,Delivery,Order delivery is delayed,Medium,Pending,2026-03-11,,A005
+CQ811,C009,Account,Want to update account details,Medium,Pending,2026-01-14,,A002
+CQ319,C041,Product,Need product information,Low,Pending,2026-11-03,,A002
+CQ050,C069,Delivery,Order delivery is delayed,Low,Resolved,2026-09-24,2026-09-28,A004
+CQ447,C095,Refund,Refund not received,High,Resolved,2026-07-15,2026-07-21,A003
+CQ143,C041,Login,Unable to login to account,Low,Resolved,2026-05-25,2026-05-26,A003
+CQ969,C002,Refund,Refund not received,High,Resolved,2026-08-22,2026-08-23,A004
+CQ346,C024,Refund,Refund not received,High,Resolved,2026-08-07,2026-08-08,A004
+CQ972,C091,Payment,Payment deducted but order not confirmed,High,Pending,2026-05-05,,A004
+CQ134,C095,Delivery,Order delivery is delayed,Medium,Resolved,2026-09-25,2026-09-29,A004
+CQ105,C024,Payment,Payment deducted but order not confirmed,High,Resolved,2026-03-27,2026-04-02,A002
+CQ007,C004,Product,Need product information,Medium,Pending,2026-10-01,,A002
+CQ601,C088,Login,Unable to login to account,Medium,Resolved,2026-09-15,2026-09-19,A001
+CQ497,C073,Refund,Refund not received,High,Pending,2026-08-11,,A001
